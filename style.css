@@ -8,7 +8,7 @@
 
 body{
     font-family:Arial, sans-serif;
-    background:#ac4b6a;
+    background:#8f0e80;
     padding:20px;
 }
 
@@ -24,7 +24,7 @@ h1{
 }
 
 .card{
-    background:rgb(255, 250, 250);
+    background:white;
     padding:20px;
     border-radius:10px;
     box-shadow:0 2px 8px rgba(0,0,0,0.2);
